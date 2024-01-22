@@ -1,9 +1,10 @@
 import React from "react";
+import Meal from "./components/Meal";
 
 const App = () => {
   return (
     <>
-      <h1>React Meal App Advance TypeScript</h1>
+      <Meal />
     </>
   );
 };
