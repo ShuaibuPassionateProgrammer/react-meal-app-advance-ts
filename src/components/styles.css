@@ -13,16 +13,19 @@
 
 .card {
   background: rgb(255, 249, 249);
-  font-size: 12px;
+  font-size: 1rem; /* Using rem for scalability */
   color: rgb(68, 68, 68);
   margin: 10px;
-  padding: 30px;
-  transition: 1s ease;
+  padding: 20px; /* Reduced padding */
+  transition: transform 0.3s ease; /* Smooth hover transition */
   cursor: pointer;
+  max-width: 300px; /* Max width to keep cards uniform */
+  width: 100%; /* Make card flexible */
 }
 
 .card:hover {
-  transform: scale(1.1);
+  transform: scale(1.05); /* Slight zoom effect */
+  transform-origin: center; /* Zoom from the center */
 }
 
 .content {
@@ -34,10 +37,25 @@
 
 p {
   font-weight: bold;
+  font-size: 0.9rem; /* Adjusted font size for readability */
 }
 
 img {
   border-radius: 5px;
-  height: 200px;
-  width: 300px;
+  max-width: 100%; /* Ensure images are responsive */
+  height: auto; /* Maintain aspect ratio */
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 15px; /* Reduced padding for smaller screens */
+  }
+
+  .content {
+    flex-direction: column; /* Stack content vertically on smaller screens */
+  }
+
+  p {
+    font-size: 1rem; /* Larger font size for readability */
+  }
 }
