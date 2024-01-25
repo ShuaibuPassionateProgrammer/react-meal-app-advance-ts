@@ -2,9 +2,9 @@ import Meal from "./components/Meal";
 
 const App = () => {
   return (
-    <>
+    <div>
       <Meal />
-    </>
+    </div>
   );
 };
 
